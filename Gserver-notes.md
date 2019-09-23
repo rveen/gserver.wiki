@@ -1,6 +1,6 @@
 # Mathjax support
 
-Include this in .conf/context.ogdl:
+Include this in the HTML header located in .conf/context.ogdl:
 
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="/static/mathjax/tex-chtml.js"></script>
